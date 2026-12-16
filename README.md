@@ -587,6 +587,6 @@ MoneyFlow is a product-management case study and educational prototype—not a r
 ## Author
 
 **Shantanu Chaudhary**  
-B.Tech Electrical and Communication Engineering @ DTU 
+B.Tech Electronics and Communication Engineering @ DTU 
 
 
