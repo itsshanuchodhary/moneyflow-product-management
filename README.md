@@ -586,11 +586,7 @@ MoneyFlow is a product-management case study and educational prototype—not a r
 
 ## Author
 
-**Abhishek Kumar Gond**  
-B.Tech Chemical Engineering @ IIT Guwahati 
+**Shantanu Chaudhary**  
+B.Tech Electrical and Communication Engineering @ DTU 
 
----
 
-## License
-
-Released under the [MIT License](./LICENSE).
